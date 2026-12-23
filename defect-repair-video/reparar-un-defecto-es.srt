@@ -1,0 +1,212 @@
+1
+00:00:00,500 --> 00:00:02,720
+Puede reparar un defecto desde la aplicación
+
+2
+00:00:02,740 --> 00:00:03,480
+móvil.
+
+3
+00:00:03,500 --> 00:00:04,960
+Búsquelo en un activo,
+
+4
+00:00:04,980 --> 00:00:06,400
+registre lo que hizo,
+
+5
+00:00:06,420 --> 00:00:08,213
+agregue imágenes o audio,
+
+6
+00:00:08,233 --> 00:00:09,400
+y complételo.
+
+7
+00:00:09,420 --> 00:00:11,520
+Toque Defectos en la pantalla de la
+
+8
+00:00:11,540 --> 00:00:12,840
+lista de servicios.
+
+9
+00:00:12,860 --> 00:00:14,240
+El botón está arriba,
+
+10
+00:00:14,260 --> 00:00:16,440
+junto a Retirar Servicios.
+
+11
+00:00:16,460 --> 00:00:17,760
+Busque el activo.
+
+12
+00:00:17,780 --> 00:00:19,360
+Escriba el número de activo,
+
+13
+00:00:19,380 --> 00:00:21,000
+la marca o el modelo.
+
+14
+00:00:21,020 --> 00:00:24,400
+Cada activo muestra cuántos defectos pendientes tiene.
+
+15
+00:00:24,420 --> 00:00:26,280
+Toque el que va a trabajar.
+
+16
+00:00:26,300 --> 00:00:28,360
+Toque el defecto que quiere reparar.
+
+17
+00:00:28,380 --> 00:00:30,720
+La lista muestra todos los defectos pendientes
+
+18
+00:00:30,740 --> 00:00:31,920
+del activo.
+
+19
+00:00:31,940 --> 00:00:33,960
+Ingrese los detalles de la reparación.
+
+20
+00:00:33,980 --> 00:00:35,720
+El defecto está a la izquierda,
+
+21
+00:00:35,740 --> 00:00:37,600
+y la reparación a la derecha.
+
+22
+00:00:37,620 --> 00:00:39,960
+Escriba qué reemplazó o ajustó,
+
+23
+00:00:39,980 --> 00:00:41,320
+y cómo lo probó.
+
+24
+00:00:41,340 --> 00:00:44,053
+Agregue imágenes, audio o piezas.
+
+25
+00:00:44,073 --> 00:00:46,000
+Puede agregar hasta seis imágenes,
+
+26
+00:00:46,020 --> 00:00:47,640
+con la cámara o desde la galería
+
+27
+00:00:47,660 --> 00:00:48,520
+de fotos.
+
+28
+00:00:48,540 --> 00:00:50,560
+Agregue el número de notificación o de
+
+29
+00:00:50,580 --> 00:00:52,240
+orden de trabajo, si su sitio lo
+
+30
+00:00:52,260 --> 00:00:52,920
+usa.
+
+31
+00:00:52,940 --> 00:00:55,520
+Elija el estado y toque Guardar.
+
+32
+00:00:55,620 --> 00:00:57,560
+Completado cierra el defecto,
+
+33
+00:00:57,580 --> 00:00:59,440
+y necesita primero la descripción de la
+
+34
+00:00:59,460 --> 00:01:00,360
+reparación.
+
+35
+00:01:00,380 --> 00:01:02,320
+Pendiente guarda sus detalles,
+
+36
+00:01:02,340 --> 00:01:04,360
+para que la siguiente persona pueda terminar
+
+37
+00:01:04,380 --> 00:01:05,360
+el trabajo.
+
+38
+00:01:05,380 --> 00:01:06,840
+Para trabajar sin wifi,
+
+39
+00:01:06,860 --> 00:01:08,960
+toque Retirar antes de salir de la
+
+40
+00:01:08,980 --> 00:01:10,320
+zona de cobertura.
+
+41
+00:01:10,340 --> 00:01:12,280
+Seleccione los defectos que quiere llevarse,
+
+42
+00:01:12,300 --> 00:01:14,360
+y toque Retirar otra vez.
+
+43
+00:01:14,380 --> 00:01:16,320
+Mientras estén retirados a su nombre,
+
+44
+00:01:16,340 --> 00:01:18,720
+las demás personas solo pueden verlos.
+
+45
+00:01:18,740 --> 00:01:21,000
+Toque Devolver cuando regrese a la zona
+
+46
+00:01:21,020 --> 00:01:22,000
+de cobertura.
+
+47
+00:01:22,020 --> 00:01:24,040
+Sus reparaciones guardadas se envían,
+
+48
+00:01:24,060 --> 00:01:25,800
+y los demás pueden volver a trabajar
+
+49
+00:01:25,820 --> 00:01:27,040
+en esos defectos.
+
+50
+00:01:27,060 --> 00:01:29,000
+Los pasos están escritos en el artículo
+
+51
+00:01:29,020 --> 00:01:29,840
+de abajo.
+
+52
+00:01:29,860 --> 00:01:31,880
+Si algo no coincide con su sitio,
+
+53
+00:01:31,900 --> 00:01:34,240
+levante un ticket de soporte desde ahí.
+
